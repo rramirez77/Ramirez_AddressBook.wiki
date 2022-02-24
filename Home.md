@@ -16,13 +16,18 @@ All features of the program (loading from file, addition, removal, find, listing
 A.2) **List of Classes**: 
 Menu: Displays the program menu. O(1)
 
+
 Loading from file: Reads and loads a file containing an entry (or multiple) into the address book. O(n)
+
 
 Addition: Adds an entry into the address book. O(1)
 
+
 Removal: Finds and removes an entry via last name from the address book. O(n)
 
+
 Find: Finds an entry via last name from the address book. O(n)
+
 
 Listing: Prints the current list of entries in the address book. O(1)
 
@@ -32,11 +37,13 @@ Listing: Prints the current list of entries in the address book. O(1)
 
 
 **Section C**: 
+
 UML Class Hierarchy Diagram: 
 
 
 
 **Section D**: 
+
 Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 
 
@@ -49,8 +56,8 @@ D.3) Work Instance 3: Removal of a entry followed by a listing.
 
 D.4) Work Instance 4: Find using input that should retrieve at least one entry.Then find using input that should retrieve no entries.
 
-Section E: Commit History Screen shots showing the GitHub repository commits and Code tree
+**Section E**: Commit History Screen shots showing the GitHub repository commits and Code tree
 
-Section F: Demonstrate Project through YouTube video - 
+**Section F**: Demonstrate Project through YouTube video - 
 
 
