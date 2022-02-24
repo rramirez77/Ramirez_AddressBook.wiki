@@ -1,6 +1,8 @@
 Section A: Description
-    A.1)State of System: All features of the program (loading from file, addition, removal, find, listing) are working as intended.
-    A.2)List of Classes: 
+
+A.1)State of System: All features of the program (loading from file, addition, removal, find, listing) are working as intended.
+    
+A.2)List of Classes: 
 Menu: Displays the program menu. O(1)
 Loading from file: Reads and loads a file containing an entry (or multiple) into the address book. O(n)
 Addition: Adds an entry into the address book. O(1)
