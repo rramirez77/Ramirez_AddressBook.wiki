@@ -10,8 +10,10 @@ All of these features are accessible through a user driven menu.
 
 
 A.1) State of System: 
+
 All features of the program (loading from file, addition, removal, find, listing) are working as intended.
-    
+
+
 A.2) List of Classes: 
 
 Menu: Displays the program menu. O(1)
