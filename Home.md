@@ -10,12 +10,10 @@ All of these features are accessible through a user driven menu.
 
 
 A.1) State of System: 
-
 All features of the program (loading from file, addition, removal, find, listing) are working as intended.
 
 
 A.2) List of Classes: 
-
 Menu: Displays the program menu. O(1)
 
 Loading from file: Reads and loads a file containing an entry (or multiple) into the address book. O(n)
@@ -29,10 +27,14 @@ Find: Finds an entry via last name from the address book. O(n)
 Listing: Prints the current list of entries in the address book. O(1)
 
 
+
 Section B: [JavaDoc for Address Book](https://rramirez77.github.io/Ramirez_AddressBook/)
 
+
 Section C: UML/Design: contains the following
+
 C.1) UML Class Hierarchy Diagram: 
+
 
 
 Section D: Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
