@@ -18,6 +18,7 @@ Listing: Prints the current list of entries in the address book. O(1)
 
 
 Section B: [JavaDoc for Address Book](https://rramirez77.github.io/Ramirez_AddressBook/)
+
 Section C: UML/Design: contains the following
 C.1) UML Class Hierarchy Diagram: 
 
@@ -29,13 +30,12 @@ D.1) Work Instance 1: Read in entries from data file followed by listing. The da
 D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
 Show result of a new listing to standard output
 
-D.3) Work Instance 3: immediately following D.2 do a removal of a entry followed by a listing
+D.3) Work Instance 3: Removal of a entry followed by a listing.
 
-D.4) Work Instance 4: immediately following D.3 do a find using input that should retrieve at least one entry. 
-Now do a find using input that should retrieve no entries.
+D.4) Work Instance 4: Find using input that should retrieve at least one entry.Then find using input that should retrieve no entries.
 
-Section E: Commit History Screen shots showing the GitHub repository commits, Show Code tree
+Section E: Commit History Screen shots showing the GitHub repository commits and Code tree
 
-Section F: Demonstrate Project Create YouTUBE video - Not enough time
+Section F: Demonstrate Project through YouTube video - 
 
 
