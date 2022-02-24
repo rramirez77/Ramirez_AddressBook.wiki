@@ -31,11 +31,7 @@ Listing: Prints the current list of entries in the address book. O(1)
 **Section B**: [JavaDoc for Address Book](https://rramirez77.github.io/Ramirez_AddressBook/)
 
 
-**Section C**: 
-
-UML Class Hierarchy Diagram: 
-
-
+**Section C**: UML Class Hierarchy Diagram: 
 
 **Section D**: 
 
