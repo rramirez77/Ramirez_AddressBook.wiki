@@ -15,10 +15,15 @@ All features of the program (loading from file, addition, removal, find, listing
 A.2) List of Classes: 
 
 Menu: Displays the program menu. O(1)
+
 Loading from file: Reads and loads a file containing an entry (or multiple) into the address book. O(n)
+
 Addition: Adds an entry into the address book. O(1)
+
 Removal: Finds and removes an entry via last name from the address book. O(n)
+
 Find: Finds an entry via last name from the address book. O(n)
+
 Listing: Prints the current list of entries in the address book. O(1)
 
 
