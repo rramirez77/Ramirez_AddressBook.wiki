@@ -32,22 +32,19 @@ Listing: Prints the current list of entries in the address book. O(1)
 
 
 **Section C**: UML Class Hierarchy Diagram: 
+![AddressBookApplicationUML](https://user-images.githubusercontent.com/70995300/155833146-b72319bc-0e76-4d25-a41f-ec694708f585.jpg)
+
 
 **Section D**: 
+Working Screenshots: 
+[Work Instances.pdf](https://github.com/rramirez77/Ramirez_AddressBook/files/8146076/Work.Instances.pdf)
 
-Working Screenshots: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
+**Section E**: 
+Commit History Screen shots showing the GitHub repository commits and Code tree
+![codeTree](https://user-images.githubusercontent.com/70995300/155833153-26cf14f1-6ba1-42a7-b02
+![githubCommits](https://user-images.githubusercontent.com/70995300/155833156-14d76d29-cba0-4f79-ba07-0116f03d83ee.jpg)
+a-720d0069ad50.jpg)
 
-
-D.1) Work Instance 1: Read in entries from data file followed by listing. The data file must contain a minimum of 5 addresses. Show output screenshot and also show corresponding contents of data file
-
-D.2) Work Instance 2: immediately following D.1 do an addition of new AddressEntry object followed by a listing
-Show result of a new listing to standard output
-
-D.3) Work Instance 3: Removal of a entry followed by a listing.
-
-D.4) Work Instance 4: Find using input that should retrieve at least one entry.Then find using input that should retrieve no entries.
-
-**Section E**: Commit History Screen shots showing the GitHub repository commits and Code tree
 
 **Section F**: Demonstrate Project through YouTube video - 
 
