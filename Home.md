@@ -47,6 +47,6 @@ Commit History Screen shots showing the GitHub repository commits and Code tree
 a-720d0069ad50.jpg)
 
 
-**Section F**: Demonstrate Project through YouTube video https://youtu.be/HeHmRh0QCRE[YouTube Video]
+**Section F**: Demonstrate Project through YouTube video ![YouTube Video] https://youtu.be/HeHmRh0QCRE[YouTube Video]
 
 
